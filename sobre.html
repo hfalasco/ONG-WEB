@@ -9,7 +9,6 @@
 </head>
 <body>
 
-  <!-- ===== HEADER ===== -->
   <header>
     <div class="header-inner">
       <div class="logo">
@@ -60,7 +59,6 @@
       <div style="max-width:800px; margin:0 auto;">
         <span class="secao-label">Como tudo começou</span>
         <h2>Uma dedicação que<br>nasceu do coração</h2>
-
         <p style="color:var(--cor-texto-claro); font-size:1.02rem; line-height:1.8; margin-bottom:1.2rem;">
           Há mais de 17 anos, a <strong>Apoio à Proteção Animal de Guariba</strong> dedica-se à missão de salvar, cuidar e transformar a vida de animais em situação de abandono, maus-tratos e vulnerabilidade.
         </p>
@@ -78,7 +76,6 @@
         </p>
       </div>
 
-      <!-- Timeline simplificada com marcos reais -->
       <div class="timeline" style="margin-top:4rem;">
         <div class="tl-item">
           <div class="tl-icone">🌱</div>
@@ -148,7 +145,9 @@
         </p>
 
         <div style="display:flex; gap:2rem; align-items:center; background:#fff; border-radius:var(--borda-radius); box-shadow:var(--sombra); padding:2rem; flex-wrap:wrap;">
-          <div class="membro-avatar av1" style="width:120px; height:120px; border-radius:50%; flex-shrink:0; font-size:3.5rem;">👩</div>
+          <div style="width:120px; height:120px; border-radius:50%; overflow:hidden; flex-shrink:0;">
+            <img src="assets/img/marcia.jpeg" alt="Márcia, fundadora da ONG" style="width:100%; height:100%; object-fit:cover; object-position:center top;">
+          </div>
           <div>
             <h3 style="font-size:1.3rem; color:var(--cor-header-footer); margin-bottom:.3rem;">Márcia</h3>
             <p style="font-size:.85rem; color:var(--cor-primaria); font-weight:700; margin-bottom:.8rem;">Fundadora & Coordenadora Geral</p>
@@ -171,11 +170,9 @@
       <div style="max-width:800px; margin:0 auto; text-align:center;">
         <span class="secao-label">Por que fazemos isso</span>
         <h2>Nossa missão</h2>
-
         <p style="color:var(--cor-texto-claro); font-size:1.05rem; line-height:1.8; margin-bottom:2.5rem;">
           Mais do que resgatar animais, nossa missão é oferecer <strong>esperança, dignidade e a oportunidade de uma nova vida</strong>. Cada resgate, cada tratamento realizado e cada adoção concluída representam uma história de superação construída com amor, compromisso e solidariedade.
         </p>
-
         <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:1.5rem; margin-bottom:2.5rem;">
           <div style="background:var(--cor-branco); border-radius:var(--borda-radius); padding:1.8rem; box-shadow:var(--sombra); text-align:center;">
             <div style="font-size:2.5rem; margin-bottom:.8rem;">🐾</div>
@@ -193,7 +190,6 @@
             <p style="color:var(--cor-texto-claro); font-size:.9rem; line-height:1.6;">Conectamos cada animal a uma família responsável, garantindo uma adoção consciente e duradoura.</p>
           </div>
         </div>
-
         <p style="color:var(--cor-texto-claro); font-size:1.02rem; line-height:1.8; font-style:italic; border-top:2px solid #e8f5ee; padding-top:2rem;">
           "Seguimos firmes em nosso propósito: proteger aqueles que não têm voz e construir uma Guariba cada vez mais consciente, responsável e acolhedora para os animais."
         </p>
@@ -206,13 +202,12 @@
       <p>Seja adotando, doando ou se voluntariando — toda forma de apoio salva vidas.</p>
       <div class="cta-btns">
         <a href="adocao.html" class="btn btn-primario">Ver animais para adoção</a>
-        <a href="https://wa.me/+5516993713823?text=Olá!%20Quero%20me%20voluntariar%20na%20ONG." target="_blank" rel="noopener" class="btn btn-secundario">Quero ser voluntário</a>
+        <a href="https://wa.me/5516992274689?text=Olá!%20Quero%20me%20voluntariar%20na%20ONG." target="_blank" rel="noopener" class="btn btn-secundario">Quero ser voluntário</a>
       </div>
     </section>
 
   </main>
 
-  <!-- ===== FOOTER ===== -->
   <footer>
     <div class="footer-conteudo">
       <p>🐾 <strong>Apoio à Proteção Animal - Guariba</strong></p>
@@ -229,7 +224,6 @@
     </div>
   </footer>
 
-  <!-- Lightbox (mantido caso seja reaproveitado) -->
   <div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
     <button class="lightbox-fechar" id="lightbox-fechar" aria-label="Fechar">✕</button>
     <div class="lightbox-emoji" id="lightbox-emoji"></div>
@@ -238,13 +232,11 @@
 
   <script src="assets/js/script.js"></script>
   <script>
-    // ── Timeline — animação ao entrar na tela ──
     const observer = new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visivel'); });
     }, { threshold: .15 });
     document.querySelectorAll('.tl-item').forEach(el => observer.observe(el));
 
-    // ── Nav interna — destaca seção ativa ──
     const links  = document.querySelectorAll('.ancora-link');
     const secoes = document.querySelectorAll('section[id]');
     const navObs = new IntersectionObserver(entries => {
