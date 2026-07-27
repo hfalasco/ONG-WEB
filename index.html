@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
   <meta charset="UTF-8">
@@ -28,7 +29,7 @@
         </button>
         <ul id="nav-menu">
           <li><a href="#inicio">Início</a></li>
-          <li><a href="#animais">Animais</a></li>
+          <li><a href="#historia">Nossa História</a></li>
           <li><a href="sobre.html">Sobre</a></li>
           <li><a href="artigos.html">Artigos</a></li>
           <li><a href="adocao.html" class="btn-adotar">Quero Adotar</a></li>
@@ -46,108 +47,104 @@
         <h2>Todo animal merece um lar <em>cheio de amor</em></h2>
         <p>Conectamos animais resgatados de Guariba e região com famílias que desejam adotar com responsabilidade.</p>
         <div class="hero-btns">
-          <a href="#animais" class="btn btn-primario">Ver animais disponíveis</a>
-          <a href="#quem-somos" class="btn btn-secundario">Conheça nossa ONG</a>
+          <a href="adocao.html" class="btn btn-primario">Ver animais disponíveis</a>
+          <a href="#historia" class="btn btn-secundario">Conheça nossa história</a>
         </div>
       </div>
     </section>
 
-    <!-- ===== ANIMAIS ===== -->
-<section id="animais">
-  <div class="secao-titulo">
-    <h2>Animais para Adoção</h2>
-    <p>Esses bichinhos estão esperando por você.</p>
-    <div class="linha"></div>
-  </div>
-
-  <div class="grid-animais container">
-
-    <article class="card-animal">
-      <div class="foto">
-        <img src="assets/img/brancao.jpeg" alt="Brancão, cão adulto branco com manchas">
+    <!-- ===== NOSSA HISTÓRIA ===== -->
+    <section class="secao-sobre" id="historia" style="background:var(--cor-branco);">
+      <div class="secao-titulo">
+        <span class="secao-label">Nossa história</span>
+        <h2>Uma causa que nasceu de um único coração dedicado</h2>
+        <p>Conheça a jornada que transformou a proteção animal em Guariba.</p>
+        <div class="linha"></div>
       </div>
-      <div class="info">
-        <h3>Brancão</h3>
-        <div class="tags">
-          <span class="tag">Cão</span>
-          <span class="tag">Grande</span>
-          <span class="tag">2 anos</span>
-          <span class="tag">Castrado</span>
-        </div>
-        <a href="adocao.html" class="btn-card">Saiba mais</a>
+
+      <div style="max-width:760px; margin:0 auto; text-align:center;">
+        <p style="color:var(--cor-texto-claro); font-size:1.02rem; line-height:1.8; margin-bottom:1.2rem;">
+          Há mais de 17 anos, a <strong>Apoio à Proteção Animal de Guariba</strong> dedica-se a resgatar, tratar e encontrar lares responsáveis para animais em situação de abandono. Tudo começou pela dedicação incansável de <strong>Márcia</strong>, que assumiu sozinha essa missão, contando apenas com a ajuda de familiares e pessoas próximas que compartilhavam do mesmo amor pelos animais.
+        </p>
+        <p style="color:var(--cor-texto-claro); font-size:1.02rem; line-height:1.8;">
+          Com o tempo, essa corrente do bem cresceu: hoje somos uma organização <strong>100% voluntária e independente</strong>, sustentada por doações, rifas e campanhas solidárias, contando com cerca de 10 voluntários ativos que acreditam que todo animal merece uma segunda chance.
+        </p>
       </div>
-    </article>
 
-    <article class="card-animal">
-      <div class="foto">
-        <img src="assets/img/pretona.jpeg" alt="Pretona, cadela adulta preta">
-      </div>
-      <div class="info">
-        <h3>Pretona</h3>
-        <div class="tags">
-          <span class="tag">Cadela</span>
-          <span class="tag">Médio</span>
-          <span class="tag">Adulta</span>
-          <span class="tag">Não castrada</span>
-        </div>
-        <a href="adocao.html" class="btn-card">Saiba mais</a>
-      </div>
-    </article>
-
-    <article class="card-animal">
-      <div class="foto">
-        <img src="assets/img/irmaozinhos.jpeg" alt="Irmãozinhos, dupla de filhotes pretos">
-      </div>
-      <div class="info">
-        <h3>Irmãozinhos</h3>
-        <div class="tags">
-          <span class="tag">Cães</span>
-          <span class="tag">Pequeno</span>
-          <span class="tag">Filhotes</span>
-          <span class="tag">Dupla</span>
-        </div>
-        <a href="adocao.html" class="btn-card">Saiba mais</a>
-      </div>
-    </article>
-
-  </div>
-
-  <div class="ver-mais container">
-    <a href="adocao.html" class="btn btn-secundario">Ver todos os animais →</a>
-  </div>
-
-</section>
-
-    <!-- ===== SOBRE ===== -->
-    <section class="sobre" id="quem-somos"> <!-- ID atualizado para "quem-somos" tava bugado -->
-      <div class="sobre-inner" style="grid-template-columns:1fr; max-width:700px;">
-
-        <div class="sobre-texto" style="text-align:center;">
-          <h2>Quem somos</h2>
-          <p>A ONG <strong>Apoio à Proteção Animal de Guariba</strong> nasceu da dedicação incansável de <strong>Márcia</strong>, que há mais de 17 anos resgata, cuida e busca lares responsáveis para animais em situação de abandono e vulnerabilidade em Guariba e região.</p>
-          <p>Somos uma organização <strong>100% voluntária</strong>, sustentada por doações, rifas e campanhas solidárias — sem depender de recursos governamentais. Hoje contamos com cerca de 10 voluntários ativos e uma rede de colaboradores que acredita que todo animal merece uma segunda chance.</p>
-          <div class="sobre-stats" style="justify-content:center;">
-            <div class="stat">
-              <strong>17+</strong>
-              <span>Anos de atuação</span>
-            </div>
-            <div class="stat">
-              <strong>~10</strong>
-              <span>Voluntários ativos</span>
-            </div>
-            <div class="stat">
-              <strong>100%</strong>
-              <span>Voluntária e independente</span>
-            </div>
+      <div class="timeline" style="margin-top:3.5rem;">
+        <div class="tl-item">
+          <div class="tl-icone">🌱</div>
+          <div class="tl-conteudo">
+            <p class="tl-ano">Há mais de 17 anos — O começo</p>
+            <h3>Márcia e os primeiros resgates</h3>
+            <p>Tudo começou com uma pessoa e muito amor: resgatar animais em situação de rua, cuidar deles e buscar lares responsáveis.</p>
           </div>
         </div>
+        <div class="tl-item">
+          <div class="tl-icone">🤝</div>
+          <div class="tl-conteudo">
+            <p class="tl-ano">Com o tempo</p>
+            <h3>Nasce uma rede de voluntários</h3>
+            <p>A causa ganhou força e novos corações: hoje contamos com cerca de 10 voluntários ativos e uma rede de colaboradores.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-icone">🍚</div>
+          <div class="tl-conteudo">
+            <p class="tl-ano">Uma conquista importante</p>
+            <h3>Banco de Rações</h3>
+            <p>Fruto da persistência de Márcia, o Banco de Rações passou a apoiar famílias e protetores independentes de Guariba.</p>
+          </div>
+        </div>
+        <div class="tl-item">
+          <div class="tl-icone">🐾</div>
+          <div class="tl-conteudo">
+            <p class="tl-ano">Hoje</p>
+            <h3>Uma causa em constante crescimento</h3>
+            <p>Seguimos firmes resgatando, cuidando e conectando animais a famílias que desejam adotar com responsabilidade.</p>
+          </div>
+        </div>
+      </div>
 
-
-
+      <div style="max-width:800px; margin:3rem auto 0; text-align:center;">
+        <a href="sobre.html#historia" class="btn btn-secundario" style="border-color:var(--cor-secundaria); color:var(--cor-secundaria);">Leia a história completa →</a>
       </div>
     </section>
 
-    
+    <!-- ===== NÚMEROS ===== -->
+    <section class="secao-sobre fundo-escuro">
+      <div class="secao-titulo">
+        <span class="secao-label">Nosso impacto</span>
+        <h2 style="color:#fff;">Números que contam nossa história</h2>
+        <p style="color:#d6cfe6;">Cada número aqui representa uma vida transformada.</p>
+      </div>
+      <div class="numeros-grid">
+        <div class="numero-card">
+          <div class="valor">17+</div>
+          <div class="descricao">Anos de atuação</div>
+        </div>
+        <div class="numero-card">
+          <div class="valor">~10</div>
+          <div class="descricao">Voluntários ativos</div>
+        </div>
+        <div class="numero-card">
+          <div class="valor">100%</div>
+          <div class="descricao">Voluntária e independente</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== CTA FINAL ===== -->
+    <section class="cta-sobre">
+      <h2>Faça parte dessa história 🐾</h2>
+      <p>Seja adotando, doando ou se voluntariando — toda forma de apoio salva vidas.</p>
+      <div class="cta-btns">
+        <a href="adocao.html" class="btn btn-primario">Ver animais para adoção</a>
+        <a href="https://wa.me/5516992274689?text=Olá!%20Quero%20ajudar%20a%20ONG." target="_blank" rel="noopener" class="btn btn-secundario">Quero ajudar</a>
+      </div>
+    </section>
+
+
 
   <!-- ===== FOOTER ===== -->
 <footer>
@@ -157,12 +154,10 @@
       🐾 <strong>Apoio à Proteção Animal - Guariba</strong>
     </p>
 
- 
+    <address>
       Guariba - SP |
-      <a>
-        Protecaoanimalguariba@gmail.com
-      </a>
-    
+      <a href="mailto:Protecaoanimalguariba@gmail.com">Protecaoanimalguariba@gmail.com</a>
+    </address>
 
     <nav class="footer-links" aria-label="Links institucionais">
       <a href="artigos.html">Artigos</a>
@@ -182,5 +177,11 @@
 </footer>
 
   <script src="assets/js/script.js"></script>
+  <script>
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visivel'); });
+    }, { threshold: .15 });
+    document.querySelectorAll('.tl-item').forEach(el => observer.observe(el));
+  </script>
 </body>
 </html>
