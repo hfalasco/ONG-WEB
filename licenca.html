@@ -9,7 +9,7 @@
 </head>
 <body>
 
-  <header>
+  <header id="topo">
     <div class="header-inner">
 
       <div class="logo">
@@ -21,10 +21,16 @@
         </div>
       </div>
 
-      <nav aria-label="Navegação principal">
-        <ul>
-          <li><a href="index.html">Voltar ao início</a></li>
+      <nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-menu">
+          <li><a href="index.html#inicio">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="adocao.html">Adote</a></li>
           <li><a href="artigos.html">Artigos</a></li>
+          <li><a href="https://wa.me/5516992274689?text=Olá!%20Quero%20fazer%20uma%20doação." class="btn-adotar" target="_blank" rel="noopener">Fazer Doação</a></li>
         </ul>
       </nav>
 
@@ -80,11 +86,48 @@
 
   </main>
 
-  <footer>
-    <p>
-      &copy; 2026 Apoio à Proteção Animal - Guariba
-    </p>
+  <footer class="footer-v2">
+    <div class="footer-v2-principal">
+      <div class="footer-v2-marca">
+        <span class="logo-icone">🐾</span>
+        <div>
+          <h2>Apoio à Proteção Animal</h2>
+          <span>Guariba - SP</span>
+        </div>
+      </div>
+      <div class="footer-v2-menus">
+        <div class="footer-v2-col">
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="index.html#inicio">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="adocao.html">Adote</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Institucional</h3>
+          <ul>
+            <li><a href="artigos.html">Artigos</a></li>
+            <li><a href="licenca.html">Direitos e Licença</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Contato</h3>
+          <div class="footer-v2-social">
+            <a href="https://wa.me/5516992274689" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="mailto:Protecaoanimalguariba@gmail.com" aria-label="E-mail">✉️</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-v2-bottom">
+      <div class="footer-v2-bottom-inner">
+        <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. · Projeto acadêmico · Engenharia de Software</p>
+        <a href="#topo" class="voltar-topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
   </footer>
 
+  <script src="assets/js/script.js"></script>
 </body>
 </html>

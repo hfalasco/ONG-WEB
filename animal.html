@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Adote | Apoio à Proteção Animal - Guariba</title>
+  <meta name="description" content="Conheça a história completa deste animal disponível para adoção na ONG Apoio à Proteção Animal de Guariba - SP.">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <header id="topo">
+    <div class="header-inner">
+      <div class="logo">
+        <span class="logo-icone">🐾</span>
+        <div class="logo-texto">
+          <h1>Apoio à Proteção Animal</h1>
+          <span>Guariba - SP</span>
+        </div>
+      </div>
+      <nav>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
+          <span></span><span></span><span></span>
+        </button>
+        <ul id="nav-menu">
+          <li><a href="index.html#inicio">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="adocao.html">Adote</a></li>
+          <li><a href="artigos.html">Artigos</a></li>
+          <li><a href="https://wa.me/5516992274689?text=Olá!%20Quero%20fazer%20uma%20doação." class="btn-adotar" target="_blank" rel="noopener">Fazer Doação</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ===== HERO DO ANIMAL ===== -->
+    <section class="detalhe-hero">
+      <a href="adocao.html" class="voltar">&larr; Voltar para todos os animais</a>
+      <h1 id="detalhe-titulo">Adote</h1>
+      <div class="tags" id="detalhe-tags"></div>
+    </section>
+
+    <!-- ===== GALERIA + INFO ===== -->
+    <section class="detalhe-corpo">
+      <div class="detalhe-galeria efeito-relevo" id="detalhe-galeria"></div>
+      <div class="detalhe-info">
+        <h2>Um pouco sobre mim</h2>
+        <p id="detalhe-descricao"></p>
+        <a href="#" id="detalhe-whatsapp" class="btn-card" target="_blank" rel="noopener">💬 Quero adotar</a>
+      </div>
+    </section>
+
+    <!-- ===== VEJA TAMBÉM ===== -->
+    <section class="veja-tambem">
+      <div class="secao-titulo">
+        <h2>Veja também</h2>
+        <p>Outros animais que também estão esperando por um lar.</p>
+        <div class="linha"></div>
+      </div>
+      <div class="grid-veja-tambem" id="veja-tambem"></div>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer-v2">
+    <div class="footer-v2-principal">
+      <div class="footer-v2-marca">
+        <span class="logo-icone">🐾</span>
+        <div>
+          <h2>Apoio à Proteção Animal</h2>
+          <span>Guariba - SP</span>
+        </div>
+      </div>
+      <div class="footer-v2-menus">
+        <div class="footer-v2-col">
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="index.html#inicio">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="adocao.html">Adote</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Institucional</h3>
+          <ul>
+            <li><a href="artigos.html">Artigos</a></li>
+            <li><a href="licenca.html">Direitos e Licença</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Contato</h3>
+          <div class="footer-v2-social">
+            <a href="https://wa.me/5516992274689" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="mailto:Protecaoanimalguariba@gmail.com" aria-label="E-mail">✉️</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-v2-bottom">
+      <div class="footer-v2-bottom-inner">
+        <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. · Projeto acadêmico · Engenharia de Software</p>
+        <a href="#topo" class="voltar-topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/animais.js"></script>
+  <script src="assets/js/script.js"></script>
+  <script>
+    const id = new URLSearchParams(location.search).get('id');
+    const animal = ANIMAIS.find(a => a.id === id);
+
+    if (!animal) {
+      location.href = 'adocao.html';
+    } else {
+      document.title = `Adote ${animal.sexo === 'femea' ? 'a' : 'o'} ${animal.nome} | Apoio à Proteção Animal - Guariba`;
+
+      document.getElementById('detalhe-titulo').textContent =
+        `Adote ${animal.dupla ? 'os' : (animal.sexo === 'femea' ? 'a' : 'o')} ${animal.nome}`;
+
+      document.getElementById('detalhe-tags').innerHTML =
+        animal.infos.map(t => `<span class="tag">${t}</span>`).join('');
+
+      document.getElementById('detalhe-galeria').innerHTML = renderCarrossel(animal);
+
+      document.getElementById('detalhe-descricao').textContent = animal.descricao;
+
+      document.getElementById('detalhe-whatsapp').href = whatsappAdotar(animal);
+
+      document.getElementById('veja-tambem').innerHTML = renderVejaTambem(animal.id, 4);
+
+      ativarCarrosseis(document);
+      ativarEfeitoRelevo(document);
+    }
+  </script>
+
+</body>
+</html>

@@ -10,7 +10,7 @@
 <body>
 
   <!-- ===== HEADER ===== -->
-  <header>
+  <header id="topo">
     <div class="header-inner">
 
       <div class="logo">
@@ -28,11 +28,11 @@
           <span></span>
         </button>
         <ul id="nav-menu">
-          <li><a href="#inicio">Início</a></li>
-          <li><a href="#historia">Nossa História</a></li>
+          <li><a href="index.html#inicio">Início</a></li>
           <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="adocao.html">Adote</a></li>
           <li><a href="artigos.html">Artigos</a></li>
-          <li><a href="adocao.html" class="btn-adotar">Quero Adotar</a></li>
+          <li><a href="https://wa.me/5516992274689?text=Olá!%20Quero%20fazer%20uma%20doação." class="btn-adotar" target="_blank" rel="noopener">Fazer Doação</a></li>
         </ul>
       </nav>
 
@@ -53,6 +53,31 @@
       </div>
     </section>
 
+    <!-- ===== DESTAQUES ===== -->
+    <section class="destaques" style="padding:0;">
+      <div class="destaque-bloco efeito-relevo foto">
+        <img src="assets/img/brancao.jpeg" alt="" class="destaque-bloco-fundo" aria-hidden="true">
+        <div class="destaque-icone">💜</div>
+        <h3>Faça uma doação</h3>
+        <p>Ajude a manter nosso trabalho</p>
+        <a href="https://wa.me/5516992274689?text=Olá!%20Quero%20fazer%20uma%20doação." target="_blank" rel="noopener" class="btn">Saiba mais</a>
+      </div>
+      <div class="destaque-bloco efeito-relevo foto">
+        <img src="assets/img/pretona.jpeg" alt="" class="destaque-bloco-fundo" aria-hidden="true">
+        <div class="destaque-icone">🤝</div>
+        <h3>Seja voluntário</h3>
+        <p>Ajude nos cuidados diários dos animais</p>
+        <a href="https://wa.me/5516992274689?text=Olá!%20Quero%20me%20voluntariar%20na%20ONG." target="_blank" rel="noopener" class="btn">Saiba mais</a>
+      </div>
+      <div class="destaque-bloco efeito-relevo foto">
+        <img src="assets/img/Caramelo.jpeg" alt="" class="destaque-bloco-fundo" aria-hidden="true">
+        <div class="destaque-icone">🐕</div>
+        <h3>Quero adotar!</h3>
+        <p>Candidate-se para a adoção responsável</p>
+        <a href="adocao.html" class="btn">Saiba mais</a>
+      </div>
+    </section>
+
     <!-- ===== NOSSA HISTÓRIA ===== -->
     <section class="secao-sobre" id="historia" style="background:var(--cor-branco);">
       <div class="secao-titulo">
@@ -62,13 +87,36 @@
         <div class="linha"></div>
       </div>
 
-      <div style="max-width:760px; margin:0 auto; text-align:center;">
-        <p style="color:var(--cor-texto-claro); font-size:1.02rem; line-height:1.8; margin-bottom:1.2rem;">
-          Há mais de 17 anos, a <strong>Apoio à Proteção Animal de Guariba</strong> dedica-se a resgatar, tratar e encontrar lares responsáveis para animais em situação de abandono. Tudo começou pela dedicação incansável de <strong>Márcia</strong>, que assumiu sozinha essa missão, contando apenas com a ajuda de familiares e pessoas próximas que compartilhavam do mesmo amor pelos animais.
-        </p>
-        <p style="color:var(--cor-texto-claro); font-size:1.02rem; line-height:1.8;">
-          Com o tempo, essa corrente do bem cresceu: hoje somos uma organização <strong>100% voluntária e independente</strong>, sustentada por doações, rifas e campanhas solidárias, contando com cerca de 10 voluntários ativos que acreditam que todo animal merece uma segunda chance.
-        </p>
+      <div class="sobre-split">
+        <div class="sobre-split-texto">
+          <p>
+            Há mais de 17 anos, a <strong>Apoio à Proteção Animal de Guariba</strong> dedica-se a resgatar, tratar e encontrar lares responsáveis para animais em situação de abandono. Tudo começou pela dedicação incansável de <strong>Márcia</strong>, que assumiu sozinha essa missão, contando apenas com a ajuda de familiares e pessoas próximas que compartilhavam do mesmo amor pelos animais.
+          </p>
+          <p>
+            Com o tempo, essa corrente do bem cresceu: hoje somos uma organização <strong>100% voluntária e independente</strong>, sustentada por doações, rifas e campanhas solidárias, contando com cerca de 10 voluntários ativos que acreditam que todo animal merece uma segunda chance.
+          </p>
+          <a href="sobre.html#historia" class="btn btn-secundario" style="border-color:var(--cor-secundaria); color:var(--cor-secundaria);">Leia a história completa →</a>
+        </div>
+        <div class="sobre-split-galeria">
+          <div class="foto efeito-relevo">
+            <div class="carr-track">
+              <div class="carr-slide"><img src="assets/img/marcia.jpeg" alt="Márcia, fundadora da ONG"></div>
+              <div class="carr-slide"><img src="assets/img/brancao.jpeg" alt="Animal resgatado pela ONG"></div>
+              <div class="carr-slide"><img src="assets/img/Caramelo.jpeg" alt="Filhotes resgatados pela ONG"></div>
+              <div class="carr-slide"><img src="assets/img/Natalia.jpeg" alt="Natália, voluntária da ONG"></div>
+              <div class="carr-slide"><img src="assets/img/irma-da-natalia.jpeg" alt="Irmã da Natália, voluntária da ONG"></div>
+            </div>
+            <button class="carr-btn prev" aria-label="Anterior">&#8249;</button>
+            <button class="carr-btn next" aria-label="Próximo">&#8250;</button>
+            <div class="carr-dots">
+              <button class="carr-dot ativo" data-index="0"></button>
+              <button class="carr-dot" data-index="1"></button>
+              <button class="carr-dot" data-index="2"></button>
+              <button class="carr-dot" data-index="3"></button>
+              <button class="carr-dot" data-index="4"></button>
+            </div>
+          </div>
+        </div>
       </div>
 
       <div class="timeline" style="margin-top:3.5rem;">
@@ -104,10 +152,6 @@
             <p>Seguimos firmes resgatando, cuidando e conectando animais a famílias que desejam adotar com responsabilidade.</p>
           </div>
         </div>
-      </div>
-
-      <div style="max-width:800px; margin:3rem auto 0; text-align:center;">
-        <a href="sobre.html#historia" class="btn btn-secundario" style="border-color:var(--cor-secundaria); color:var(--cor-secundaria);">Leia a história completa →</a>
       </div>
     </section>
 
@@ -147,41 +191,57 @@
 
 
   <!-- ===== FOOTER ===== -->
-<footer>
-  <div class="footer-conteudo">
+  <footer class="footer-v2">
+    <div class="footer-v2-principal">
+      <div class="footer-v2-marca">
+        <span class="logo-icone">🐾</span>
+        <div>
+          <h2>Apoio à Proteção Animal</h2>
+          <span>Guariba - SP</span>
+        </div>
+      </div>
+      <div class="footer-v2-menus">
+        <div class="footer-v2-col">
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="index.html#inicio">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="adocao.html">Adote</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Institucional</h3>
+          <ul>
+            <li><a href="artigos.html">Artigos</a></li>
+            <li><a href="licenca.html">Direitos e Licença</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Contato</h3>
+          <div class="footer-v2-social">
+            <a href="https://wa.me/5516992274689" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="mailto:Protecaoanimalguariba@gmail.com" aria-label="E-mail">✉️</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-v2-bottom">
+      <div class="footer-v2-bottom-inner">
+        <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. · Projeto acadêmico · Engenharia de Software</p>
+        <a href="#topo" class="voltar-topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
+  </footer>
 
-    <p>
-      🐾 <strong>Apoio à Proteção Animal - Guariba</strong>
-    </p>
-
-    <address>
-      Guariba - SP |
-      <a href="mailto:Protecaoanimalguariba@gmail.com">Protecaoanimalguariba@gmail.com</a>
-    </address>
-
-    <nav class="footer-links" aria-label="Links institucionais">
-      <a href="artigos.html">Artigos</a>
-      <a href="licenca.html">Direitos e Licença</a>
-    </nav>
-
-    <p class="copyright">
-      &copy; 2026 Apoio à Proteção Animal.
-      Todos os direitos reservados.
-    </p>
-
-    <p class="projeto-info">
-      Projeto acadêmico · Engenharia de Software · Frontend
-    </p>
-
-  </div>
-</footer>
-
+  <script src="assets/js/animais.js"></script>
   <script src="assets/js/script.js"></script>
   <script>
     const observer = new IntersectionObserver(entries => {
       entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visivel'); });
     }, { threshold: .15 });
     document.querySelectorAll('.tl-item').forEach(el => observer.observe(el));
+    ativarCarrosseis(document);
+    ativarEfeitoRelevo(document);
   </script>
 </body>
 </html>

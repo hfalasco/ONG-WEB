@@ -6,84 +6,11 @@
   <title>Adoção | Apoio à Proteção Animal - Guariba</title>
   <meta name="description" content="Conheça os animais disponíveis para adoção responsável na ONG Apoio à Proteção Animal de Guariba - SP.">
   <link rel="stylesheet" href="assets/css/style.css">
-  <style>
-    /* ===== FIX CARROSSEL — setas posicionadas corretamente ===== */
-    .card-animal .foto {
-      position: relative;
-      overflow: hidden;
-    }
-
-    /* trilho e slides */
-    .carr-track {
-      display: flex;
-      transition: transform 0.35s ease;
-      width: 100%;
-    }
-    .carr-slide {
-      min-width: 100%;
-      width: 100%;
-      flex-shrink: 0;
-    }
-    .carr-slide img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-
-    /* setas */
-    .carr-btn {
-      position: absolute;
-      top: 50%;
-      transform: translateY(-50%);
-      z-index: 10;
-      background: rgba(0, 0, 0, 0.45);
-      color: #fff;
-      border: none;
-      border-radius: 50%;
-      width: 2rem;
-      height: 2rem;
-      font-size: 1.2rem;
-      line-height: 1;
-      cursor: pointer;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      transition: background 0.2s;
-    }
-    .carr-btn:hover { background: rgba(0, 0, 0, 0.7); }
-    .carr-btn.prev  { left: 0.4rem; }
-    .carr-btn.next  { right: 0.4rem; }
-    .carr-btn.oculto { display: none; }
-
-    /* dots */
-    .carr-dots {
-      position: absolute;
-      bottom: 0.5rem;
-      left: 50%;
-      transform: translateX(-50%);
-      display: flex;
-      gap: 0.35rem;
-      z-index: 10;
-    }
-    .carr-dot {
-      width: 0.5rem;
-      height: 0.5rem;
-      border-radius: 50%;
-      background: rgba(255,255,255,0.5);
-      border: none;
-      cursor: pointer;
-      padding: 0;
-      transition: background 0.2s;
-    }
-    .carr-dot.ativo { background: #fff; }
-
-  </style>
 </head>
 <body>
 
   <!-- ===== HEADER ===== -->
-  <header>
+  <header id="topo">
     <div class="header-inner">
       <div class="logo">
         <span class="logo-icone">🐾</span>
@@ -98,10 +25,10 @@
         </button>
         <ul id="nav-menu">
           <li><a href="index.html#inicio">Início</a></li>
-          <li><a href="index.html#historia">Nossa História</a></li>
           <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="adocao.html">Adote</a></li>
           <li><a href="artigos.html">Artigos</a></li>
-          <li><a href="adocao.html" class="btn-adotar">Quero Adotar</a></li>
+          <li><a href="https://wa.me/5516992274689?text=Olá!%20Quero%20fazer%20uma%20doação." class="btn-adotar" target="_blank" rel="noopener">Fazer Doação</a></li>
         </ul>
       </nav>
     </div>
@@ -115,204 +42,43 @@
       <p>Cada um desses bichinhos tem uma história e está esperando por uma família. Será que o seu próximo companheiro está aqui?</p>
     </section>
  
-    <!-- ===== FILTROS ===== -->
-    <div class="filtros-wrap">
-      <div class="filtros">
-        <button class="filtro-btn ativo" data-filtro="todos">Todos</button>
-        <button class="filtro-btn" data-filtro="adulto">Adultos</button>
-        <button class="filtro-btn" data-filtro="filhote">Filhotes</button>
-        <button class="filtro-btn" data-filtro="macho">Machos</button>
-        <button class="filtro-btn" data-filtro="femea">Fêmeas</button>
-        <button class="filtro-btn" data-filtro="dupla">Duplas</button>
-        <button class="filtro-btn" data-filtro="urgente">Adoção Urgente</button>
-      </div>
-    </div>
- 
-    <!-- ===== GRADE DE ANIMAIS ===== -->
-    <section class="adocao-secao">
-      <div class="grid-animais container">
- 
-        <!-- BRANCÃO -->
-        <article class="card-animal" data-tags="adulto macho urgente">
-          <div class="foto">
-            <div class="carr-track">
-              <div class="carr-slide"><img src="assets/img/brancao.jpeg" alt="Brancão"></div>
-              <div class="carr-slide"><img src="assets/img/brancao2.jpeg" alt="Brancão 2"></div>
-            </div>
-            <button class="carr-btn prev" aria-label="Anterior">&#8249;</button>
-            <button class="carr-btn next" aria-label="Próximo">&#8250;</button>
-            <div class="carr-dots">
-              <button class="carr-dot ativo" data-index="0"></button>
-              <button class="carr-dot" data-index="1"></button>
-            </div>
+    <!-- ===== FILTROS + GRADE DE ANIMAIS ===== -->
+    <section class="adocao-secao" style="padding:0; background:var(--bege);">
+      <div class="adocao-layout">
+
+        <aside class="filtros-sidebar">
+          <div class="filtro-grupo">
+            <h4>Sexo</h4>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="sexo" value="femea"> Fêmea</label>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="sexo" value="macho"> Macho</label>
           </div>
-          <div class="info">
-            <h3>Cachorro</h3>
-            <div class="tags">
-              <span class="tag">Macho</span>
-              <span class="tag">Porte Grande</span>
-              <span class="tag">2 anos</span>
-              <span class="tag">Castrado</span>
-              <span class="tag">Dócil</span>
-            </div>
-            <a href="https://wa.me/5516992274689?text=Olá!%20Tenho%20interesse%20em%20adotar%20o%20Brancão." class="btn-card" target="_blank" rel="noopener">Quero adotar</a>
+          <div class="filtro-grupo">
+            <h4>Porte</h4>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="porte" value="grande"> G (mais de 25kg)</label>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="porte" value="medio"> M (até 25kg)</label>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="porte" value="pequeno"> P (até 10kg)</label>
           </div>
-        </article>
- 
-        <!-- PRETONA -->
-        <article class="card-animal" data-tags="adulto femea">
-          <div class="foto">
-            <div class="carr-track">
-              <div class="carr-slide"><img src="assets/img/pretona.jpeg" alt="Pretona"></div>
-              <div class="carr-slide"><img src="assets/img/pretona.jpeg" alt="Pretona 2"></div>
-            </div>
-            <button class="carr-btn prev" aria-label="Anterior">&#8249;</button>
-            <button class="carr-btn next" aria-label="Próximo">&#8250;</button>
-            <div class="carr-dots">
-              <button class="carr-dot ativo" data-index="0"></button>
-              <button class="carr-dot" data-index="1"></button>
-            </div>
+          <div class="filtro-grupo">
+            <h4>Idade</h4>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="idade" value="filhote"> Filhote</label>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="idade" value="adulto"> Adulto</label>
           </div>
-          <div class="info">
-            <h3>Pretona</h3>
-            <div class="tags">
-              <span class="tag">Femêa</span>
-              <span class="tag">Médio</span>
-              <span class="tag">Adulta</span>
-              <span class="tag">Não castrada</span>
-            </div>
-            <a href="https://wa.me/5516992274689?text=Olá!%20Tenho%20interesse%20em%20adotar%20a%20Pretona." class="btn-card" target="_blank" rel="noopener">Quero adotar</a>
+          <div class="filtro-grupo">
+            <h4>Situação</h4>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="situacao" value="dupla"> Dupla</label>
+            <label class="filtro-opcao"><input type="checkbox" data-grupo="situacao" value="urgente"> Adoção urgente</label>
           </div>
-        </article>
- 
-        <!-- IRMÃOZINHOS -->
-        <article class="card-animal" data-tags="filhote dupla">
-          <div class="foto">
-            <div class="carr-track">
-              <div class="carr-slide"><img src="assets/img/irmaozinhos.jpeg" alt="Irmãozinhos"></div>
-            </div>
-            <button class="carr-btn prev oculto" aria-label="Anterior">&#8249;</button>
-            <button class="carr-btn next oculto" aria-label="Próximo">&#8250;</button>
-          </div>
-          <div class="info">
-            <h3>Irmãozinhos</h3>
-            <div class="tags">
-              <span class="tag">Dupla</span>
-              <span class="tag">Filhotes</span>
-              <span class="tag">Pequeno</span>
-              <span class="tag">Pretos</span>
-            </div>
-            <a href="https://wa.me/5516992274689?text=Olá!%20Tenho%20interesse%20em%20adotar%20os%20Irmãozinhos." class="btn-card" target="_blank" rel="noopener">Quero adotar</a>
-          </div>
-        </article>
- 
-        <!-- FÊMEA -->
-        <article class="card-animal" data-tags="adulto femea">
-          <div class="foto">
-            <div class="carr-track">
-              <div class="carr-slide"><img src="assets/img/femea.jpeg" alt="Fêmea"></div>
-            </div>
-            <button class="carr-btn prev oculto" aria-label="Anterior">&#8249;</button>
-            <button class="carr-btn next oculto" aria-label="Próximo">&#8250;</button>
-          </div>
-          <div class="info">
-            <h3>Cachorra</h3>
-            <div class="tags">
-              <span class="tag">Femêa</span>
-              <span class="tag">Médio</span>
-              <span class="tag">Adulta</span>
-              <span class="tag">Dócil</span>
-            </div>
-            <a href="https://wa.me/5516992274689?text=Olá!%20Tenho%20interesse%20em%20adotar%20a%20Fêmea." class="btn-card" target="_blank" rel="noopener">Quero adotar</a>
-          </div>
-        </article>
- 
-        <!-- TIGRADO -->
-        <article class="card-animal" data-tags="adulto macho">
-          <div class="foto">
-            <div class="carr-track">
-              <div class="carr-slide"><img src="assets/img/tigrado.jpeg" alt="Tigrado"></div>
-            </div>
-            <button class="carr-btn prev oculto" aria-label="Anterior">&#8249;</button>
-            <button class="carr-btn next oculto" aria-label="Próximo">&#8250;</button>
-          </div>
-          <div class="info">
-            <h3>Tigrado</h3>
-            <div class="tags">
-              <span class="tag">Cão</span>
-              <span class="tag">Grande</span>
-              <span class="tag">Adulto</span>
-              <span class="tag">Nao Castrado</span>
-            </div>
-            <a href="https://wa.me/5516992274689?text=Olá!%20Tenho%20interesse%20em%20adotar%20o%20Tigrado." class="btn-card" target="_blank" rel="noopener">Quero adotar</a>
-          </div>
-        </article>
- 
-        <!-- CARAMELOS -->
-        <article class="card-animal" data-tags="filhote dupla">
-          <div class="foto">
-            <div class="carr-track">
-              <div class="carr-slide"><img src="assets/img/Caramelo.jpeg" alt="Caramelos"></div>
-              <div class="carr-slide"><img src="assets/img/Caramelo2.jpeg" alt="Caramelos 2"></div>
-              <div class="carr-slide"><img src="assets/img/Caramelo3.jpeg" alt="Caramelos 3"></div>
-            </div>
-            <button class="carr-btn prev" aria-label="Anterior">&#8249;</button>
-            <button class="carr-btn next" aria-label="Próximo">&#8250;</button>
-            <div class="carr-dots">
-              <button class="carr-dot ativo" data-index="0"></button>
-              <button class="carr-dot" data-index="1"></button>
-              <button class="carr-dot" data-index="2"></button>
-            </div>
-          </div>
-          <div class="info">
-            <h3>Caramelos</h3>
-            <div class="tags">
-              <span class="tag">Dupla</span>
-              <span class="tag">Filhotes</span>
-              <span class="tag">Pequeno</span>
-              <span class="tag">Caramelo</span>
-            </div>
-            <a href="https://wa.me/5516992274689?text=Olá!%20Tenho%20interesse%20em%20adotar%20os%20Caramelos." class="btn-card" target="_blank" rel="noopener">Quero adotar</a>
-          </div>
-        </article>
- 
-        <!-- NENENZINHOS -->
-        <article class="card-animal" data-tags="filhote">
-          <div class="foto">
-            <div class="carr-track">
-              <div class="carr-slide"><img src="assets/img/nenem1.jpeg" alt="Nenenzinhos 1"></div>
-              <div class="carr-slide"><img src="assets/img/nenem2.jpeg" alt="Nenenzinhos 2"></div>
-              <div class="carr-slide"><img src="assets/img/nenem3.jpeg" alt="Nenenzinhos 3"></div>
-              <div class="carr-slide"><img src="assets/img/nenem4.jpeg" alt="Nenenzinhos 4"></div>
-              <div class="carr-slide"><img src="assets/img/nenem5.jpeg" alt="Nenenzinhos 5"></div>
-            </div>
-            <button class="carr-btn prev" aria-label="Anterior">&#8249;</button>
-            <button class="carr-btn next" aria-label="Próximo">&#8250;</button>
-            <div class="carr-dots">
-              <button class="carr-dot ativo" data-index="0"></button>
-              <button class="carr-dot" data-index="1"></button>
-              <button class="carr-dot" data-index="2"></button>
-              <button class="carr-dot" data-index="3"></button>
-              <button class="carr-dot" data-index="4"></button>
-            </div>
-          </div>
-          <div class="info">
-            <h3>Nenenzinhos</h3>
-            <div class="tags">
-              <span class="tag">Ninhada</span>
-              <span class="tag">Filhotes</span>
-              <span class="tag">Bebês</span>
-              <span class="tag">Caramelo</span>
-            </div>
-            <a href="https://wa.me/5516992274689?text=Olá!%20Tenho%20interesse%20em%20adotar%20um%20dos%20Nenenzinhos." class="btn-card" target="_blank" rel="noopener">Quero adotar</a>
-          </div>
-        </article>
- 
-        <p class="sem-resultados">Nenhum animal encontrado com esse filtro. 🐾</p>
- 
+          <button class="filtro-limpar" id="filtro-limpar">Limpar filtros</button>
+        </aside>
+
+        <div class="adocao-conteudo">
+          <div class="grid-animais" id="grid-animais"></div>
+          <p class="sem-resultados">Nenhum animal encontrado com esse filtro. 🐾</p>
+        </div>
+
       </div>
     </section>
- 
+
     <!-- ===== PROCESSO DE ADOÇÃO ===== -->
     <section class="processo">
       <div class="secao-titulo">
@@ -354,83 +120,99 @@
   </main>
  
   <!-- ===== FOOTER ===== -->
-  <footer>
-    <div class="footer-conteudo">
-      <p>🐾 <strong>Apoio à Proteção Animal - Guariba</strong></p>
-      Guariba - SP | <a href="mailto:Protecaoanimalguariba@gmail.com">Protecaoanimalguariba@gmail.com</a>
-      <nav class="footer-links" aria-label="Links institucionais">
-        <a href="artigos.html">Artigos</a>
-        <a href="licenca.html">Direitos e Licença</a>
-      </nav>
-      <p class="copyright">&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados.</p>
-      <p class="projeto-info">Projeto acadêmico · Engenharia de Software · Frontend</p>
-    </div>  
+  <footer class="footer-v2">
+    <div class="footer-v2-principal">
+      <div class="footer-v2-marca">
+        <span class="logo-icone">🐾</span>
+        <div>
+          <h2>Apoio à Proteção Animal</h2>
+          <span>Guariba - SP</span>
+        </div>
+      </div>
+      <div class="footer-v2-menus">
+        <div class="footer-v2-col">
+          <h3>Menu</h3>
+          <ul>
+            <li><a href="index.html#inicio">Início</a></li>
+            <li><a href="sobre.html">Sobre</a></li>
+            <li><a href="adocao.html">Adote</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Institucional</h3>
+          <ul>
+            <li><a href="artigos.html">Artigos</a></li>
+            <li><a href="licenca.html">Direitos e Licença</a></li>
+          </ul>
+        </div>
+        <div class="footer-v2-col">
+          <h3>Contato</h3>
+          <div class="footer-v2-social">
+            <a href="https://wa.me/5516992274689" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+            <a href="mailto:Protecaoanimalguariba@gmail.com" aria-label="E-mail">✉️</a>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-v2-bottom">
+      <div class="footer-v2-bottom-inner">
+        <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. · Projeto acadêmico · Engenharia de Software</p>
+        <a href="#topo" class="voltar-topo">Voltar ao topo ↑</a>
+      </div>
+    </div>
   </footer>
- 
+
+  <script src="assets/js/animais.js"></script>
   <script src="assets/js/script.js"></script>
   <script>
-    // ===== CARROSSÉIS =====
-    document.querySelectorAll('.card-animal').forEach(card => {
-      const track = card.querySelector('.carr-track');
-      if (!track) return;
- 
-      const slides = track.querySelectorAll('.carr-slide');
-      const total  = slides.length;
-      if (total <= 1) return;
- 
-      const btnPrev = card.querySelector('.carr-btn.prev');
-      const btnNext = card.querySelector('.carr-btn.next');
-      const dots    = card.querySelectorAll('.carr-dot');
-      let atual = 0;
- 
-      function ir(n) {
-        atual = (n + total) % total;
-        track.style.transform = `translateX(-${atual * 100}%)`;
-        dots.forEach((d, i) => d.classList.toggle('ativo', i === atual));
-      }
- 
-      btnPrev.addEventListener('click', () => ir(atual - 1));
-      btnNext.addEventListener('click', () => ir(atual + 1));
-      dots.forEach(dot => {
-        dot.addEventListener('click', () => ir(parseInt(dot.dataset.index)));
-      });
- 
-      // swipe touch
-      let startX = 0;
-      track.addEventListener('touchstart', e => { startX = e.touches[0].clientX; }, { passive: true });
-      track.addEventListener('touchend',   e => {
-        const diff = startX - e.changedTouches[0].clientX;
-        if (Math.abs(diff) > 40) ir(diff > 0 ? atual + 1 : atual - 1);
-      });
-    });
- 
-    // ===== FILTROS =====
-    const botoes = document.querySelectorAll('.filtro-btn');
-    const cards  = document.querySelectorAll('.card-animal');
+    // ===== RENDERIZAÇÃO DOS CARDS =====
+    const grid = document.getElementById('grid-animais');
     const semResultados = document.querySelector('.sem-resultados');
- 
-    botoes.forEach(btn => {
-      btn.addEventListener('click', () => {
-        botoes.forEach(b => b.classList.remove('ativo'));
-        btn.classList.add('ativo');
- 
-        const filtro = btn.dataset.filtro;
-        let visiveis = 0;
- 
-        cards.forEach(card => {
-          const tags = card.dataset.tags || '';
-          if (filtro === 'todos' || tags.includes(filtro)) {
-            card.classList.remove('oculto');
-            visiveis++;
-          } else {
-            card.classList.add('oculto');
-          }
-        });
- 
-        semResultados.style.display = visiveis === 0 ? 'block' : 'none';
+
+    function renderGrid(lista) {
+      grid.innerHTML = lista.map(renderCardAnimal).join('');
+      ativarEfeitoRelevo(grid);
+      semResultados.style.display = lista.length === 0 ? 'block' : 'none';
+    }
+
+    renderGrid(ANIMAIS);
+
+    // ===== FILTROS (checkboxes por grupo: OR dentro do grupo, AND entre grupos) =====
+    const checkboxes = document.querySelectorAll('.filtro-opcao input[type="checkbox"]');
+
+    function grupoValores(grupo) {
+      return Array.from(checkboxes)
+        .filter(c => c.dataset.grupo === grupo && c.checked)
+        .map(c => c.value);
+    }
+
+    function aplicarFiltros() {
+      const sexo = grupoValores('sexo');
+      const porte = grupoValores('porte');
+      const idade = grupoValores('idade');
+      const situacao = grupoValores('situacao');
+
+      const filtrados = ANIMAIS.filter(a => {
+        if (sexo.length && !sexo.includes(a.sexo)) return false;
+        if (porte.length && !porte.includes(a.porte)) return false;
+        if (idade.length && !idade.includes(a.idade)) return false;
+        if (situacao.length) {
+          const bate = situacao.some(s => (s === 'dupla' && a.dupla) || (s === 'urgente' && a.urgente));
+          if (!bate) return false;
+        }
+        return true;
       });
+
+      renderGrid(filtrados);
+    }
+
+    checkboxes.forEach(c => c.addEventListener('change', aplicarFiltros));
+
+    document.getElementById('filtro-limpar').addEventListener('click', () => {
+      checkboxes.forEach(c => { c.checked = false; });
+      renderGrid(ANIMAIS);
     });
   </script>
- 
+
 </body>
 </html>
