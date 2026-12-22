@@ -1,105 +1,47 @@
 // =============================================
 // Apoio à Proteção Animal - Guariba
-// script.js — Interatividade Global
+// script.js: menu, revelação ao rolar e nav interna
 // =============================================
 
-document.addEventListener('DOMContentLoaded', () => {
-
-  // --- Menu Hamburguer ---
+(() => {
+  // --- Menu mobile ---
   const toggle = document.getElementById('menu-toggle');
-  const navMenu = document.getElementById('nav-menu');
+  const menu = document.getElementById('nav-menu');
 
-  if (toggle && navMenu) {
-    toggle.addEventListener('click', () => {
-      toggle.classList.toggle('ativo');
-      navMenu.classList.toggle('aberto');
-    });
-
-    // Fechar menu ao clicar em um link
-    navMenu.querySelectorAll('a').forEach(link => {
-      link.addEventListener('click', () => {
-        toggle.classList.remove('ativo');
-        navMenu.classList.remove('aberto');
-      });
-    });
+  function abrirMenu(aberto) {
+    toggle.setAttribute('aria-expanded', aberto);
+    toggle.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
+    menu.classList.toggle('aberto', aberto);
+    document.body.classList.toggle('menu-aberto', aberto);
   }
 
-  // --- Animação de entrada dos cards ao rolar a página ---
-  const observer = new IntersectionObserver((entries) => {
-    entries.forEach((entry, i) => {
-      if (entry.isIntersecting) {
-        setTimeout(() => {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-        }, i * 100);
-        observer.unobserve(entry.target);
-      }
-    });
-  }, { threshold: 0.1 });
-
-  document.querySelectorAll('.card-animal').forEach(card => {
-    card.style.opacity = '0';
-    card.style.transform = 'translateY(30px)';
-    card.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
-    observer.observe(card);
+  toggle.addEventListener('click', () => abrirMenu(toggle.getAttribute('aria-expanded') !== 'true'));
+  menu.addEventListener('click', e => { if (e.target.closest('a')) abrirMenu(false); });
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && menu.classList.contains('aberto')) { abrirMenu(false); toggle.focus(); }
   });
+  matchMedia('(min-width: 861px)').addEventListener('change', () => abrirMenu(false));
 
-  // --- Validação do Formulário de Contato ---
-  const form = document.getElementById('form-contato');
-
-  if (form) {
-    form.addEventListener('submit', (e) => {
-      e.preventDefault();
-
-      const nome = form.querySelector('#nome');
-      const email = form.querySelector('#email');
-      const mensagem = form.querySelector('#mensagem');
-      let valido = true;
-
-      // Limpar erros anteriores
-      form.querySelectorAll('.erro-msg').forEach(el => el.remove());
-      form.querySelectorAll('.campo-erro').forEach(el => el.classList.remove('campo-erro'));
-
-      if (!nome.value.trim()) {
-        mostrarErro(nome, 'Por favor, informe seu nome.');
-        valido = false;
-      }
-
-      if (!email.value.trim() || !validarEmail(email.value)) {
-        mostrarErro(email, 'Informe um e-mail válido.');
-        valido = false;
-      }
-
-      if (!mensagem.value.trim()) {
-        mostrarErro(mensagem, 'Escreva sua mensagem.');
-        valido = false;
-      }
-
-      if (valido) {
-        mostrarSucesso();
-        form.reset();
-      }
+  // --- Revelação ao rolar (sem JS, tudo já nasce visível) ---
+  const revelar = new IntersectionObserver(entradas => {
+    entradas.forEach(e => {
+      if (!e.isIntersecting) return;
+      e.target.classList.add('visivel');
+      revelar.unobserve(e.target);
     });
-  }
+  }, { rootMargin: '0px 0px -8% 0px' });
+  document.querySelectorAll('[data-revela]').forEach(el => revelar.observe(el));
 
-  function mostrarErro(campo, msg) {
-    campo.classList.add('campo-erro');
-    const erro = document.createElement('span');
-    erro.className = 'erro-msg';
-    erro.textContent = msg;
-    campo.parentNode.appendChild(erro);
+  // --- Nav interna da página Sobre ---
+  const links = [...document.querySelectorAll('.nav-ancora a')];
+  if (links.length) {
+    const secoes = new IntersectionObserver(entradas => {
+      entradas.forEach(e => {
+        const link = links.find(l => l.hash === `#${e.target.id}`);
+        if (e.isIntersecting) link.setAttribute('aria-current', 'true');
+        else link.removeAttribute('aria-current');
+      });
+    }, { rootMargin: '-40% 0px -55% 0px' });
+    links.forEach(l => secoes.observe(document.querySelector(l.hash)));
   }
-
-  function mostrarSucesso() {
-    const alerta = document.createElement('div');
-    alerta.className = 'alerta-sucesso';
-    alerta.textContent = '✅ Mensagem enviada com sucesso! Entraremos em contato em breve.';
-    form.insertAdjacentElement('beforebegin', alerta);
-    setTimeout(() => alerta.remove(), 4000);
-  }
-
-  function validarEmail(email) {
-    return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  }
-
-});
+})();
