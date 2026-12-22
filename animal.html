@@ -5,138 +5,109 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Adote | Apoio à Proteção Animal - Guariba</title>
   <meta name="description" content="Conheça a história completa deste animal disponível para adoção na ONG Apoio à Proteção Animal de Guariba - SP.">
+  <meta name="theme-color" content="#f6f4fa">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Adote | Apoio à Proteção Animal - Guariba">
+  <meta property="og:description" content="Conheça a história completa deste animal disponível para adoção na ONG Apoio à Proteção Animal de Guariba - SP.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body id="topo">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
   <!-- ===== HEADER ===== -->
-  <header id="topo">
-    <div class="header-inner">
-      <div class="logo">
-        <span class="logo-icone"></span>
-        <div class="logo-texto">
-          <h1>Apoio à Proteção Animal</h1>
-          <span>Guariba - SP</span>
-        </div>
-      </div>
-      <nav>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
-          <span></span><span></span><span></span>
+  <header class="cabecalho">
+    <div class="container cabecalho-linha">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo.webp" alt="" width="52" height="52">
+        <span><strong>Apoio à Proteção Animal</strong><small>Guariba - SP</small></span>
+      </a>
+      <nav aria-label="Principal">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span>
         </button>
         <ul id="nav-menu">
-          <li><a href="index.html#inicio">Início</a></li>
+          <li><a href="index.html">Início</a></li>
           <li><a href="sobre.html">Sobre</a></li>
-          <li><a href="adocao.html">Adote</a></li>
+          <li><a href="adocao.html" aria-current="page">Adote</a></li>
           <li><a href="artigos.html">Artigos</a></li>
-          <li><a href="https://wa.me/5516992274689?text=Olá!%20Quero%20fazer%20uma%20doação." class="btn-adotar" target="_blank" rel="noopener">Fazer Doação</a></li>
+          <li><a href="https://wa.me/5516992274689?text=Ol%C3%A1%21%20Quero%20fazer%20uma%20doa%C3%A7%C3%A3o." class="btn btn-primario btn-menor" target="_blank" rel="noopener">Fazer doação</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
 
-    <!-- ===== HERO DO ANIMAL ===== -->
-    <section class="detalhe-hero">
-      <a href="adocao.html" class="voltar">&larr; Voltar para todos os animais</a>
-      <h1 id="detalhe-titulo">Adote</h1>
-      <div class="tags" id="detalhe-tags"></div>
-    </section>
-
-    <!-- ===== GALERIA + INFO ===== -->
-    <section class="detalhe-corpo">
-      <div class="detalhe-galeria efeito-relevo" id="detalhe-galeria"></div>
-      <div class="detalhe-info">
-        <h2>Um pouco sobre mim</h2>
-        <p id="detalhe-descricao"></p>
-        <a href="#" id="detalhe-whatsapp" class="btn-card" target="_blank" rel="noopener">💬 Quero adotar</a>
+    <article class="container animal">
+      <a href="adocao.html" class="voltar"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,128a8,8,0,0,1-8,8H59.31l58.35,58.34a8,8,0,0,1-11.32,11.32l-72-72a8,8,0,0,1,0-11.32l72-72a8,8,0,0,1,11.32,11.32L59.31,120H216A8,8,0,0,1,224,128Z"/></svg> Voltar para todos os animais</a>
+      <div class="animal-corpo">
+        <div class="galeria" id="detalhe-galeria"></div>
+        <div class="animal-info">
+          <p class="urgente" id="detalhe-urgente" hidden>Adoção urgente</p>
+          <h1 id="detalhe-titulo">Adote</h1>
+          <ul class="fatos" id="detalhe-tags"></ul>
+          <h2>Um pouco sobre mim</h2>
+          <p id="detalhe-descricao"></p>
+          <a href="https://wa.me/5516992274689" id="detalhe-whatsapp" class="btn btn-primario" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg> Quero adotar</a>
+          <p class="nota">Anúncio publicado pela ONG em <span id="detalhe-data"></span>. <a id="detalhe-post" href="https://www.instagram.com/protecaoanimal.guariba/" target="_blank" rel="noopener">Ver o post no Instagram</a>. Confirme pelo WhatsApp se ainda está disponível.</p>
+          <p class="nota">A conversa é direto com a ONG, pelo WhatsApp. Antes da adoção, fazemos uma entrevista para conhecer seu perfil.</p>
+        </div>
       </div>
-    </section>
+    </article>
 
     <!-- ===== VEJA TAMBÉM ===== -->
-    <section class="veja-tambem">
-      <div class="secao-titulo">
-        <h2>Veja também</h2>
-        <p>Outros animais que também estão esperando por um lar.</p>
-        <div class="linha"></div>
+    <section class="secao secao-clara" id="outros">
+      <div class="container">
+        <h2 class="titulo-secao">Veja também</h2>
+        <ul class="grade-animais grade-relacionados" id="veja-tambem"></ul>
       </div>
-      <div class="grid-veja-tambem" id="veja-tambem"></div>
     </section>
 
   </main>
 
   <!-- ===== FOOTER ===== -->
-  <footer class="footer-v2">
-    <div class="footer-v2-principal">
-      <div class="footer-v2-marca">
-        <span class="logo-icone"></span>
-        <div>
-          <h2>Apoio à Proteção Animal</h2>
-          <span>Guariba - SP</span>
-        </div>
+  <footer class="rodape">
+    <div class="container rodape-topo">
+      <div class="rodape-marca">
+        <img src="assets/img/logo.webp" alt="" width="88" height="88" loading="lazy">
+        <p><strong>Apoio à Proteção Animal</strong><br>Guariba - SP</p>
       </div>
-      <div class="footer-v2-menus">
-        <div class="footer-v2-col">
-          <h3>Menu</h3>
-          <ul>
-            <li><a href="index.html#inicio">Início</a></li>
-            <li><a href="sobre.html">Sobre</a></li>
-            <li><a href="adocao.html">Adote</a></li>
-          </ul>
-        </div>
-        <div class="footer-v2-col">
-          <h3>Institucional</h3>
-          <ul>
-            <li><a href="artigos.html">Artigos</a></li>
-            <li><a href="licenca.html">Direitos e Licença</a></li>
-          </ul>
-        </div>
-        <div class="footer-v2-col">
-          <h3>Contato</h3>
-          <div class="footer-v2-social">
-            <a href="https://wa.me/5516992274689" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-            <a href="mailto:Protecaoanimalguariba@gmail.com" aria-label="E-mail">✉️</a>
-          </div>
-        </div>
+      <nav aria-label="Menu do rodapé">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="adocao.html">Adote</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Institucional">
+        <h2>Institucional</h2>
+        <ul>
+          <li><a href="artigos.html">Artigos</a></li>
+          <li><a href="licenca.html">Direitos e Licença</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contato</h2>
+        <ul>
+          <li><a href="https://wa.me/5516992274689" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg> (16) 99227-4689</a></li>
+          <li><a href="https://www.instagram.com/protecaoanimal.guariba/" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> @protecaoanimal.guariba</a></li>
+          <li><a href="mailto:Protecaoanimalguariba@gmail.com"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg> Protecaoanimalguariba@gmail.com</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-v2-bottom">
-      <div class="footer-v2-bottom-inner">
-        <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. · Projeto acadêmico · Engenharia de Software</p>
-        <a href="#topo" class="voltar-topo">Voltar ao topo ↑</a>
-      </div>
+    <div class="container rodape-base">
+      <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. Projeto acadêmico de Engenharia de Software.</p>
+      <a href="#topo">Voltar ao topo <svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg></a>
     </div>
   </footer>
 
-  <script src="assets/js/animais.js"></script>
   <script src="assets/js/script.js"></script>
-  <script>
-    const id = new URLSearchParams(location.search).get('id');
-    const animal = ANIMAIS.find(a => a.id === id);
-
-    if (!animal) {
-      location.href = 'adocao.html';
-    } else {
-      document.title = `Adote ${animal.sexo === 'femea' ? 'a' : 'o'} ${animal.nome} | Apoio à Proteção Animal - Guariba`;
-
-      document.getElementById('detalhe-titulo').textContent =
-        `Adote ${animal.dupla ? 'os' : (animal.sexo === 'femea' ? 'a' : 'o')} ${animal.nome}`;
-
-      document.getElementById('detalhe-tags').innerHTML =
-        animal.infos.map(t => `<span class="tag">${t}</span>`).join('');
-
-      document.getElementById('detalhe-galeria').innerHTML = renderCarrossel(animal);
-
-      document.getElementById('detalhe-descricao').textContent = animal.descricao;
-
-      document.getElementById('detalhe-whatsapp').href = whatsappAdotar(animal);
-
-      document.getElementById('veja-tambem').innerHTML = renderVejaTambem(animal.id, 4);
-
-      ativarCarrosseis(document);
-      ativarEfeitoRelevo(document);
-    }
-  </script>
-
+  <script src="assets/js/animais.js"></script>
+  <script src="assets/js/animal.js"></script>
 </body>
 </html>

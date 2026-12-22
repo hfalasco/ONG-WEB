@@ -1,7 +1,7 @@
 # Apoio à Proteção Animal - Guariba
 
 <div align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/194/194279.png" width="100" alt="Logo ONG Pets">
+  <img src="assets/img/logo.webp" width="100" alt="Logo ONG Pets">
 
   <h1>🐾 Apoio à Proteção Animal - Guariba</h1>
 
@@ -51,13 +51,27 @@ O projeto foi desenvolvido com as tecnologias fundamentais da web, priorizando o
 ONG-WEB/
 │
 ├── index.html          # Página principal
-├── site.html           # Estrutura base do site
-├── assets/
-│   ├── css/            # Arquivos de estilização
-│   ├── js/             # Scripts de interatividade
-│   └── img/            # Imagens e recursos visuais
-└── README.md           # Documentação do projeto
+├── sobre.html          # História, equipe e missão
+├── adocao.html         # Lista de animais com filtros
+├── animal.html         # Detalhe de um animal (?id=...)
+├── artigos.html        # Publicações educativas
+├── licenca.html        # Direitos e licença
+├── DESIGN.md           # Decisões visuais (cores, fontes, movimento)
+└── assets/
+    ├── css/            # Estilos
+    ├── fonts/          # Fontes hospedadas no próprio site
+    ├── js/             # Interatividade e dados dos animais (animais.js)
+    └── img/            # Fotos originais; img/web tem as versões usadas no site
 ```
+
+## 🐶 Como adicionar um animal
+
+1. Salve a foto em `assets/img/web/` em dois tamanhos WebP: `nome-480.webp` (480px de largura) e `nome-1000.webp` (até 1000px).
+2. Copie um bloco de `ANIMAIS_PUBLICADOS` em `assets/js/animais.js`, troque os dados e use `fotos: ['nome']`.
+
+O animal aparece sozinho na página inicial, na lista de adoção e na página de detalhe.
+
+Cada anúncio tem a data (`publicadoEm`) e o código (`post`) do post no Instagram da ONG, e sai do site sozinho após 60 dias (`VALIDADE_DIAS`). Se todos vencerem, o site aponta para o Instagram.
 
 ## 📄 Licença
 

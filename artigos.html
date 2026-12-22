@@ -3,187 +3,146 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Artigos — Apoio à Proteção Animal Guariba</title>
+  <title>Artigos | Apoio à Proteção Animal - Guariba</title>
   <meta name="description" content="Artigos e publicações educativas sobre proteção animal, castração, saúde e bem-estar de cães e gatos.">
+  <meta name="theme-color" content="#f6f4fa">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Artigos | Apoio à Proteção Animal - Guariba">
+  <meta property="og:description" content="Artigos e publicações educativas sobre proteção animal, castração, saúde e bem-estar de cães e gatos.">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preload" href="assets/fonts/bricolage-grotesque.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/style.css">
+  <script>document.documentElement.classList.add('js')</script>
 </head>
-<body>
+<body id="topo">
+  <a class="pular" href="#conteudo">Pular para o conteúdo</a>
 
-  <header id="topo">
-    <div class="header-inner">
-      <div class="logo">
-        <span class="logo-icone"></span>
-        <div class="logo-texto">
-          <h1>Apoio à Proteção Animal</h1>
-          <span>Guariba - SP</span>
-        </div>
-      </div>
-      <nav>
-        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu">
-          <span></span><span></span><span></span>
+  <!-- ===== HEADER ===== -->
+  <header class="cabecalho">
+    <div class="container cabecalho-linha">
+      <a href="index.html" class="logo">
+        <img src="assets/img/logo.webp" alt="" width="52" height="52">
+        <span><strong>Apoio à Proteção Animal</strong><small>Guariba - SP</small></span>
+      </a>
+      <nav aria-label="Principal">
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span><span></span>
         </button>
         <ul id="nav-menu">
-          <li><a href="index.html#inicio">Início</a></li>
+          <li><a href="index.html">Início</a></li>
           <li><a href="sobre.html">Sobre</a></li>
           <li><a href="adocao.html">Adote</a></li>
-          <li><a href="artigos.html">Artigos</a></li>
-          <li><a href="https://wa.me/5516992274689?text=Olá!%20Quero%20fazer%20uma%20doação." class="btn-adotar" target="_blank" rel="noopener">Fazer Doação</a></li>
+          <li><a href="artigos.html" aria-current="page">Artigos</a></li>
+          <li><a href="https://wa.me/5516992274689?text=Ol%C3%A1%21%20Quero%20fazer%20uma%20doa%C3%A7%C3%A3o." class="btn btn-primario btn-menor" target="_blank" rel="noopener">Fazer doação</a></li>
         </ul>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="conteudo">
 
-    <section class="hero-artigos">
-      <h1>Artigos e Publicações</h1>
-      <p>Informação e conscientização sobre proteção animal</p>
+    <section class="topo-pagina">
+      <div class="container">
+        <h1>Artigos e publicações</h1>
+        <p>Informação e conscientização sobre proteção animal.</p>
+      </div>
     </section>
-
-    <div class="grid-artigos">
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo1.png" alt="BENEFÍCIOS DA CASTRAÇÃO EM CÃES E GATOS">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>BENEFÍCIOS DA CASTRAÇÃO EM CÃES E GATOS</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/CZc8MlHro1v/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo2.png" alt="CINOMOSE, JÁ OUVIR FALAR?">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>CINOMOSE, JÁ OUVIR FALAR?</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/CbsSUFfLHQt/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo3.png" alt="OS PRINCIPAIS CRIMES DE MAUS TRATOS">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>OS PRINCIPAIS CRIMES DE MAUS TRATOS</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/DCfQIcuSj21/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo4.png" alt="MEU PET MORREU, E AGORA O QUE FAZER?">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>MEU PET MORREU, E AGORA O QUE FAZER?</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/C9Nsrj8PY9E/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo5.png" alt="ANTICONCEPCIONAL E OS RISCOS DE CÂNCER PARA SEU PET">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>ANTICONCEPCIONAL E OS RISCOS DE CÂNCER PARA SEU PET</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/C5TRISLLljL/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo6.png" alt="RESGATE, DEPOIS PEÇA AJUDA!">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>RESGATE, DEPOIS PEÇA AJUDA!</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/CljFA36rX_a/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo7.png" alt="CARRAPATOS">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>CARRAPATOS</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/Cc6dbFiLj6h/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo8.png" alt="O CHOCOLATE É BOM MAS, NÃO PARA O SEU PET">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>O CHOCOLATE É BOM MAS, NÃO PARA O SEU PET</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/CcTN90oL7Ki/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-      <article class="card-artigo">
-        <div class="card-artigo-img">
-          <img src="assets/img/artigo9.png" alt="ADOTEI UMA ANIMALZINHO E AGORA?">
-        </div>
-        <div class="card-artigo-corpo">
-          <h3>ADOTEI UMA ANIMALZINHO E AGORA?</h3>
-          <p class="card-artigo-meta">Instagram</p>
-          <a href="https://www.instagram.com/p/CZFXzR0L1W9/" target="_blank" rel="noopener noreferrer" class="btn-card">Ver no Instagram →</a>
-        </div>
-      </article>
-
-    </div>
+    <section class="container artigos">
+      <ul>
+        <li class="destaque">
+          <a href="https://www.instagram.com/p/CZc8MlHro1v/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo1.webp" width="597" height="594" alt="">
+            <div><h2>Benefícios da castração em cães e gatos</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/CbsSUFfLHQt/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo2-480.webp" width="593" height="572" alt="">
+            <div><h2>Cinomose, já ouviu falar?</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/DCfQIcuSj21/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo3-480.webp" width="593" height="571" alt="">
+            <div><h2>Os principais crimes de maus-tratos</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/C9Nsrj8PY9E/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo4-480.webp" width="592" height="567" alt="" loading="lazy">
+            <div><h2>Meu pet morreu, e agora, o que fazer?</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/C5TRISLLljL/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo5-480.webp" width="589" height="567" alt="" loading="lazy">
+            <div><h2>Anticoncepcional e os riscos de câncer para seu pet</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/CljFA36rX_a/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo6-480.webp" width="595" height="591" alt="" loading="lazy">
+            <div><h2>Resgate, depois peça ajuda!</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/Cc6dbFiLj6h/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo7-480.webp" width="591" height="571" alt="" loading="lazy">
+            <div><h2>Carrapatos</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/CcTN90oL7Ki/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo8-480.webp" width="472" height="591" alt="" loading="lazy">
+            <div><h2>O chocolate é bom, mas não para o seu pet</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+        <li>
+          <a href="https://www.instagram.com/p/CZFXzR0L1W9/" target="_blank" rel="noopener noreferrer">
+            <img src="assets/img/web/artigo9-480.webp" width="591" height="591" alt="" loading="lazy">
+            <div><h2>Adotei um animalzinho, e agora?</h2><span class="link-seta"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> Ver no Instagram</span></div>
+          </a>
+        </li>
+      </ul>
+    </section>
 
   </main>
 
-  <footer class="footer-v2">
-    <div class="footer-v2-principal">
-      <div class="footer-v2-marca">
-        <span class="logo-icone"></span>
-        <div>
-          <h2>Apoio à Proteção Animal</h2>
-          <span>Guariba - SP</span>
-        </div>
+  <!-- ===== FOOTER ===== -->
+  <footer class="rodape">
+    <div class="container rodape-topo">
+      <div class="rodape-marca">
+        <img src="assets/img/logo.webp" alt="" width="88" height="88" loading="lazy">
+        <p><strong>Apoio à Proteção Animal</strong><br>Guariba - SP</p>
       </div>
-      <div class="footer-v2-menus">
-        <div class="footer-v2-col">
-          <h3>Menu</h3>
-          <ul>
-            <li><a href="index.html#inicio">Início</a></li>
-            <li><a href="sobre.html">Sobre</a></li>
-            <li><a href="adocao.html">Adote</a></li>
-          </ul>
-        </div>
-        <div class="footer-v2-col">
-          <h3>Institucional</h3>
-          <ul>
-            <li><a href="artigos.html">Artigos</a></li>
-            <li><a href="licenca.html">Direitos e Licença</a></li>
-          </ul>
-        </div>
-        <div class="footer-v2-col">
-          <h3>Contato</h3>
-          <div class="footer-v2-social">
-            <a href="https://wa.me/5516992274689" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
-            <a href="mailto:Protecaoanimalguariba@gmail.com" aria-label="E-mail">✉️</a>
-          </div>
-        </div>
+      <nav aria-label="Menu do rodapé">
+        <h2>Menu</h2>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="adocao.html">Adote</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Institucional">
+        <h2>Institucional</h2>
+        <ul>
+          <li><a href="artigos.html">Artigos</a></li>
+          <li><a href="licenca.html">Direitos e Licença</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contato</h2>
+        <ul>
+          <li><a href="https://wa.me/5516992274689" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M187.58,144.84l-32-16a8,8,0,0,0-8,.5l-14.69,9.8a40.55,40.55,0,0,1-16-16l9.8-14.69a8,8,0,0,0,.5-8l-16-32A8,8,0,0,0,104,64a40,40,0,0,0-40,40,88.1,88.1,0,0,0,88,88,40,40,0,0,0,40-40A8,8,0,0,0,187.58,144.84ZM152,176a72.08,72.08,0,0,1-72-72A24,24,0,0,1,99.29,80.46l11.48,23L101,118a8,8,0,0,0-.73,7.51,56.47,56.47,0,0,0,30.15,30.15A8,8,0,0,0,138,155l14.61-9.74,23,11.48A24,24,0,0,1,152,176ZM128,24A104,104,0,0,0,36.18,176.88L24.83,210.93a16,16,0,0,0,20.24,20.24l34.05-11.35A104,104,0,1,0,128,24Zm0,192a87.87,87.87,0,0,1-44.06-11.81,8,8,0,0,0-6.54-.67L40,216,52.47,178.6a8,8,0,0,0-.66-6.54A88,88,0,1,1,128,216Z"/></svg> (16) 99227-4689</a></li>
+          <li><a href="https://www.instagram.com/protecaoanimal.guariba/" target="_blank" rel="noopener"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160ZM176,24H80A56.06,56.06,0,0,0,24,80v96a56.06,56.06,0,0,0,56,56h96a56.06,56.06,0,0,0,56-56V80A56.06,56.06,0,0,0,176,24Zm40,152a40,40,0,0,1-40,40H80a40,40,0,0,1-40-40V80A40,40,0,0,1,80,40h96a40,40,0,0,1,40,40ZM192,76a12,12,0,1,1-12-12A12,12,0,0,1,192,76Z"/></svg> @protecaoanimal.guariba</a></li>
+          <li><a href="mailto:Protecaoanimalguariba@gmail.com"><svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M224,48H32a8,8,0,0,0-8,8V192a16,16,0,0,0,16,16H216a16,16,0,0,0,16-16V56A8,8,0,0,0,224,48ZM203.43,64,128,133.15,52.57,64ZM216,192H40V74.19l82.59,75.71a8,8,0,0,0,10.82,0L216,74.19V192Z"/></svg> Protecaoanimalguariba@gmail.com</a></li>
+        </ul>
       </div>
     </div>
-    <div class="footer-v2-bottom">
-      <div class="footer-v2-bottom-inner">
-        <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. · Projeto acadêmico · Engenharia de Software</p>
-        <a href="#topo" class="voltar-topo">Voltar ao topo ↑</a>
-      </div>
+    <div class="container rodape-base">
+      <p>&copy; 2026 Apoio à Proteção Animal. Todos os direitos reservados. Projeto acadêmico de Engenharia de Software.</p>
+      <a href="#topo">Voltar ao topo <svg class="icone" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="currentColor"><path d="M205.66,117.66a8,8,0,0,1-11.32,0L136,59.31V216a8,8,0,0,1-16,0V59.31L61.66,117.66a8,8,0,0,1-11.32-11.32l72-72a8,8,0,0,1,11.32,0l72,72A8,8,0,0,1,205.66,117.66Z"/></svg></a>
     </div>
   </footer>
 
