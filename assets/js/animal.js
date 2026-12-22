@@ -8,13 +8,15 @@
   if (!animal) { location.replace('adocao.html'); return; }
 
   const el = nome => document.getElementById(`detalhe-${nome}`);
-  const chamada = `Adote ${nomeComArtigo(animal)}`;
+  const chamada = `Adote ${animal.chamada}`;
 
   document.title = `${chamada} | Apoio à Proteção Animal - Guariba`;
   el('titulo').textContent = chamada;
   el('urgente').hidden = !animal.urgente;
   el('tags').innerHTML = animal.infos.map(t => `<li>${t}</li>`).join('');
   el('descricao').textContent = animal.descricao;
+  el('data').textContent = dataPost(animal);
+  el('post').href = linkPost(animal);
   el('whatsapp').href = whatsappAdotar(animal);
 
   // --- Galeria ---
@@ -33,7 +35,8 @@
 
   // --- Veja também: os próximos da lista, para variar entre as páginas ---
   const pos = ANIMAIS.indexOf(animal);
-  document.getElementById('veja-tambem').innerHTML = [1, 2, 3, 4]
-    .map(n => ANIMAIS[(pos + n) % ANIMAIS.length])
+  const outros = [...ANIMAIS.slice(pos + 1), ...ANIMAIS.slice(0, pos)].slice(0, 4);
+  document.getElementById('outros').hidden = !outros.length;
+  document.getElementById('veja-tambem').innerHTML = outros
     .map(a => renderCardAnimal(a, '(max-width: 860px) 45vw, 280px')).join('');
 })();

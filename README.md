@@ -67,9 +67,11 @@ ONG-WEB/
 ## 🐶 Como adicionar um animal
 
 1. Salve a foto em `assets/img/web/` em dois tamanhos WebP: `nome-480.webp` (480px de largura) e `nome-1000.webp` (até 1000px).
-2. Copie um bloco de `assets/js/animais.js`, troque os dados e use `fotos: ['nome']`.
+2. Copie um bloco de `ANIMAIS_PUBLICADOS` em `assets/js/animais.js`, troque os dados e use `fotos: ['nome']`.
 
 O animal aparece sozinho na página inicial, na lista de adoção e na página de detalhe.
+
+Cada anúncio tem a data (`publicadoEm`) e o código (`post`) do post no Instagram da ONG, e sai do site sozinho após 60 dias (`VALIDADE_DIAS`). Se todos vencerem, o site aponta para o Instagram.
 
 ## 📄 Licença
 

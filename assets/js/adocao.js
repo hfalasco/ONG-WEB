@@ -24,7 +24,10 @@
     });
 
     const lista = ANIMAIS.filter(a => Object.entries(marcados).every(([grupo, valores]) =>
-      grupo === 'situacao' ? valores.some(v => a[v]) : valores.includes(a[grupo])));
+      {
+      if (grupo === 'situacao') return valores.some(v => a[v]);
+      return a[grupo] === null || [].concat(a[grupo]).some(v => valores.includes(v));
+    }));
 
     grade.innerHTML = lista.map(a => renderCardAnimal(a, '(max-width: 1100px) 45vw, 300px')).join('');
     grade.hidden = !lista.length;
@@ -39,5 +42,12 @@
     form.reset();
     painel.querySelector('summary').focus();
   });
+  // Todos os anúncios venceram: em vez de filtros, aponta para o Instagram.
+  if (!ANIMAIS.length) {
+    painel.hidden = true;
+    contagem.hidden = true;
+    document.getElementById('sem-anuncios').hidden = false;
+    return;
+  }
   aplicar();
 })();

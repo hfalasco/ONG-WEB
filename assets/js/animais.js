@@ -8,7 +8,113 @@
 // foco: parte da foto que nunca pode ser cortada (opcional)
 // =============================================
 
-const ANIMAIS = [
+// Anúncios somem sozinhos do site depois deste prazo, contado de "publicadoEm".
+const VALIDADE_DIAS = 60;
+
+const INSTAGRAM = 'https://www.instagram.com/protecaoanimal.guariba/';
+
+// Dados tirados dos posts da ONG no Instagram.
+// sexo ou porte null: o post não informa, então o animal aparece em qualquer filtro.
+const ANIMAIS_PUBLICADOS = [
+  {
+    id: 'filhote-bandana',
+    nome: 'Filhote de bandana',
+    chamada: 'o filhote de bandana',
+    post: 'DhI76_2lnJG',
+    publicadoEm: '2026-12-19',
+    sexo: ['macho'],
+    porte: null,
+    idade: 'filhote',
+    dupla: false,
+    urgente: false,
+    fotos: ['insta-filhote-bandana'],
+    infos: ['Macho', 'Filhote'],
+    descricao: 'Um filhote macho, com cerca de 30 dias na data do post, à espera de uma adoção consciente. Dê a ele uma chance de ser feliz!',
+  },
+  {
+    id: 'casal-filhotes',
+    nome: 'Casal de filhotes',
+    chamada: 'o casal de filhotes',
+    post: 'DgxaX6hIHBr',
+    publicadoEm: '2026-12-10',
+    sexo: ['femea', 'macho'],
+    porte: null,
+    idade: 'filhote',
+    dupla: true,
+    urgente: false,
+    fotos: ['insta-casal-filhotes'],
+    infos: ['Fêmea e macho', 'Filhotes', 'Vermifugados'],
+    descricao: 'Uma fêmea e um macho, com aproximadamente 1 mês na data do post, já vermifugados. Adote com responsabilidade: os interessados passam por entrevista.',
+  },
+  {
+    id: 'ninhada',
+    nome: 'Ninhada de 7 filhotes',
+    chamada: 'um filhote da ninhada',
+    post: 'Dgnzz6MoO3Z',
+    publicadoEm: '2026-12-06',
+    sexo: null,
+    porte: 'medio',
+    idade: 'filhote',
+    dupla: true,
+    urgente: false,
+    fotos: ['insta-ninhada'],
+    infos: ['Ninhada', 'Filhotes', 'Porte Médio', 'Dóceis e carinhosos'],
+    descricao: 'São 7 amiguinhos à espera de um lar, com 2 meses na data do post, dóceis e carinhosos. Eles precisam de um lar com amor, cuidado e responsabilidade. Adotar é um compromisso para a vida toda!',
+  },
+  {
+    id: 'gatinho-preto',
+    nome: 'Gatinho preto',
+    chamada: 'o gatinho preto',
+    post: 'DgmmngQoH5F',
+    publicadoEm: '2026-12-06',
+    sexo: ['macho'],
+    porte: null,
+    idade: 'filhote',
+    dupla: false,
+    urgente: true,
+    fotos: ['insta-gatinho-preto'],
+    infos: ['Macho', 'Gatinho', 'Dócil', 'Já come ração'],
+    descricao: 'Esse gatinho estava vivendo nas ruas, exposto a diversos perigos e correndo o risco de ser atropelado. É muito bonzinho e dócil, e já come ração. Merece uma família que ofereça um lar seguro e cheio de amor.',
+  },
+];
+
+const ANIMAIS = ANIMAIS_PUBLICADOS.filter(a =>
+  Date.now() - new Date(`${a.publicadoEm}T12:00:00`) < VALIDADE_DIAS * 864e5);
+
+const linkPost = a => `${INSTAGRAM}p/${a.post}/`;
+
+function dataPost(a) {
+  return new Date(`${a.publicadoEm}T12:00:00`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric' });
+}
+
+function whatsappAdotar(a) {
+  return `https://wa.me/5516992274689?text=${encodeURIComponent(`Olá! Tenho interesse em adotar ${a.chamada}. Ainda está disponível? ${linkPost(a)}`)}`;
+}
+
+function imagem(animal, i, sizes, prioridade = false) {
+  const base = `assets/img/web/${animal.fotos[i]}`;
+  const alt = animal.fotos.length > 1 ? `${animal.nome}, foto ${i + 1}` : animal.nome;
+  return `<img sizes="${sizes}" srcset="${base}-480.webp 480w, ${base}-1000.webp 1000w" src="${base}-480.webp" alt="${alt}"
+    ${animal.foco && i === 0 ? `style="object-position:${animal.foco}"` : ''} ${prioridade ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
+}
+
+function renderCardAnimal(animal, sizes) {
+  return `
+    <li class="card-animal">
+      <a href="animal.html?id=${animal.id}">
+        <div class="card-foto">${imagem(animal, 0, sizes)}</div>
+        <h3>${animal.nome}</h3>
+        <p>${animal.infos.slice(0, 3).join(', ')}</p>
+        <p class="card-data">Post de ${dataPost(animal)}</p>
+        ${animal.urgente ? '<p class="urgente">Adoção urgente</p>' : ''}
+      </a>
+    </li>`;
+}
+
+// Animais da versão anterior do site. Não aparecem mais, porque não há
+// confirmação de que ainda estão para adoção. Para mostrar um deles de novo,
+// mova o bloco para ANIMAIS_PUBLICADOS e preencha "publicadoEm".
+const ANIMAIS_ANTIGOS = [
   {
     id: 'brancao',
     nome: 'Brancão',
@@ -143,32 +249,3 @@ const ANIMAIS = [
     descricao: 'O Gatinho é um felino filhote, ainda pequeno e cheio de vida. Está sob os cuidados da ONG e espera por um lar responsável que lhe dê atenção e carinho.',
   },
 ];
-
-// "o Brancão", "a Pretona", "os Caramelos"
-function nomeComArtigo(a) {
-  return `${a.dupla ? 'os' : (a.sexo === 'femea' ? 'a' : 'o')} ${a.nome}`;
-}
-
-function whatsappAdotar(animal) {
-  const texto = encodeURIComponent(`Olá! Tenho interesse em adotar ${nomeComArtigo(animal)}.`);
-  return `https://wa.me/5516992274689?text=${texto}`;
-}
-
-function imagem(animal, i, sizes, prioridade = false) {
-  const base = `assets/img/web/${animal.fotos[i]}`;
-  const alt = animal.fotos.length > 1 ? `${animal.nome}, foto ${i + 1}` : animal.nome;
-  return `<img sizes="${sizes}" srcset="${base}-480.webp 480w, ${base}-1000.webp 1000w" src="${base}-480.webp" alt="${alt}"
-    ${animal.foco && i === 0 ? `style="object-position:${animal.foco}"` : ''} ${prioridade ? 'fetchpriority="high"' : 'loading="lazy" decoding="async"'}>`;
-}
-
-function renderCardAnimal(animal, sizes) {
-  return `
-    <li class="card-animal">
-      <a href="animal.html?id=${animal.id}">
-        <div class="card-foto">${imagem(animal, 0, sizes)}</div>
-        <h3>${animal.nome}</h3>
-        <p>${animal.infos.slice(0, 3).join(', ')}</p>
-        ${animal.urgente ? '<p class="urgente">Adoção urgente</p>' : ''}
-      </a>
-    </li>`;
-}

@@ -26,7 +26,7 @@ Bricolage Grotesque nos títulos e Figtree no texto, hospedadas em `assets/fonts
 - Ícones: Phosphor Regular.
 
 ## Movimento
-- Momento principal: na página inicial, a rolagem move a fila de animais para o lado (GSAP). No celular é rolagem lateral nativa.
+- Momento principal: na página inicial, quando há muitos animais, a rolagem move a fila para o lado (GSAP). Com poucos animais ou no celular, é rolagem lateral nativa.
 - O resto é discreto: entrada suave das seções e zoom leve na foto ao passar o mouse.
 - Só `transform` e `opacity`. Com "reduzir movimento" ativo, nada anima.
 
